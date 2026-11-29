@@ -9,7 +9,6 @@
   --link-event: #843fa1;
   --button: #037bfe;
   --font: "Open Sans", sans-serif;
-  --font-display: Anton, sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -106,8 +105,10 @@ main { padding-block: 60px; }
 
 .title, .heading {
   margin: 0 0 8px;
-  font-family: var(--font-display);
-  font-weight: 400;
+  /* Open Sans Condensed ExtraBold: narrow and heavy, for headings. */
+  font-family: var(--font);
+  font-stretch: 75%;
+  font-weight: 800;
   line-height: 1.2;
 }
 /* Page titles (h1): the same on every page. */
