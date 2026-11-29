@@ -47,9 +47,10 @@ and hosting. This file adds how changes are made and what to watch out for.
   `*/index.html`; `404.html` has no footer). Change them everywhere.
 - **Relative links only** (`../images/...` from sub-pages, `images/...` from the
   root pages), so the site also works under a sub-folder and from disk.
-- **Two fonts**: Anton for headings, Open Sans for everything else. Page titles
-  are `<h1 class="title">` (Anton 60px, 44px on phones, centred); section
-  headings are `<h2 class="heading">` (Anton 38px, 32px on phones), aligned like
+- **One font**: Open Sans. Headings use Open Sans Condensed ExtraBold
+  (`font-stretch: 75%; font-weight: 800`). Page titles
+  are `<h1 class="title">` (60px, 44px on phones, centred); section
+  headings are `<h2 class="heading">` (38px, 32px on phones), aligned like
   the text they introduce. Don't add other fonts.
 - **Colours** live in `:root` at the top of `css/site.css` (background
   `#d6a6d9`, gradient to `#ea7af0`, links `#0000ff`).
