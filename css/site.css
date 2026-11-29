@@ -250,6 +250,10 @@ main { padding-block: 60px; }
 /* Push each agency's phone line and button to the bottom so both buttons line up. */
 .agents .agent .phone { margin-top: auto; padding-top: 24px; }
 .agents .role { margin-bottom: 0; }
+/* On wider screens the buttons line up with the agent text above them (centred on phones). */
+@media (min-width: 768px) {
+  .agents .button { margin-left: 0; }
+}
 .button {
   display: block;
   width: 260px;
