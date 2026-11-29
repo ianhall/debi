@@ -53,8 +53,10 @@ and hosting. This file adds how changes are made and what to watch out for.
   the text they introduce. Don't add other fonts.
 - **Colours** live in `:root` at the top of `css/site.css` (background
   `#d6a6d9`, gradient to `#ea7af0`, links `#0000ff`).
-- **Class name clashes**: some page-level classes are short (`.kids`, `.bio`,
-  `.events`, `.music`); check `css/site.css` before reusing a name.
+- **Class name clashes**: each page's `<main>` has a page class (`characters`,
+  `bio`, `kids`, `music`, `events`, `autographs`, `contact`, `vo-help`). Don't
+  reuse these names for components, and check `css/site.css` before adding a
+  new class name.
 - **Appearances**: one table row per event, in date order, dates written like
   `January 8 - 10 2027` (no comma). The page has
   `<meta name="format-detection" content="telephone=no">` because iPhone Safari
