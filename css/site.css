@@ -312,6 +312,10 @@ main { padding-block: 60px; }
   .bio .headshot { display: block; width: 236px; margin: 0 auto; }
   .feature.book .media { order: 0; }
   .autographs, .contact-form form, .bio .credits { text-align: left; }
+  /* Voice Over Help on phones: section text left-aligned as on desktop; headings and
+     product captions stay centred. */
+  .vo-help .feature > :not(.media) { text-align: left; }
+  .vo-help .feature .heading { text-align: center; }
 }
 
 /* Characters page spacing */
