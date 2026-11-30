@@ -69,16 +69,8 @@ p:last-child { margin-bottom: 0; }
 .site-footer { padding: 52px 0; }
 .site-footer .container { display: flex; align-items: center; }
 .site-footer .container > * { flex: 1; }
-.site-footer .home-link { color: var(--link-soft); font-size: 14px; text-decoration: none; }
-.site-footer .contact-link,
-.site-footer .contact-link:visited {
-  color: var(--link);
-  font: 700 16px var(--font);
-  text-align: center;
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-.site-footer .contact-link:hover { color: #0000b3; text-decoration-thickness: 2px; }
+/* Both footer links are plain links: the site's link colour and the browser's own underline. */
+.site-footer .contact-link { text-align: center; }
 .site-footer a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 2px; }
 .social { display: flex; justify-content: flex-end; gap: 8px; }
 .social svg { display: block; height: 21px; width: auto; fill: currentColor; }
