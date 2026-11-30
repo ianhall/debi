@@ -312,6 +312,13 @@ main { padding-block: 60px; }
   .bio .headshot { display: block; width: 236px; margin: 0 auto; }
   .feature.book .media { order: 0; }
   .autographs, .contact-form form, .bio .credits { text-align: left; }
+  /* Voice Over Help on phones: section text left-aligned as on desktop; headings,
+     product captions and the Audible logo stay centred. */
+  .vo-help .feature > :not(.media) { text-align: left; }
+  .vo-help .feature .heading { text-align: center; }
+  .vo-help .audible-logo { display: block; text-align: center; }
+  /* The Sweetwater logo comes after the Supplies text on phones; keep a paragraph's gap above it. */
+  .vo-help .supplies .media { margin-top: 24px; }
 }
 
 /* Characters page spacing */
