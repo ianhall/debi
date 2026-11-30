@@ -273,8 +273,10 @@ main { padding-block: 60px; }
 .streaming .stack { display: flex; flex-direction: column; gap: 10px; }
 .streaming img { width: 200px; }
 
+/* In each row of products the captions start at the same height, and each picture
+   follows 15px below its own caption, however many lines the caption has. */
 .products { row-gap: 60px; margin-top: 30px; }
-.products .item p { min-height: 48px; margin-bottom: 15px; }
+.products .item p { margin-bottom: 15px; }
 .products .item div { text-align: center; }
 .calendly { width: 100%; height: 700px; border: 0; }
 
