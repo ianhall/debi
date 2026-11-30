@@ -273,9 +273,14 @@ main { padding-block: 60px; }
 .streaming .stack { display: flex; flex-direction: column; gap: 10px; }
 .streaming img { width: 200px; }
 
-.products { row-gap: 60px; margin-top: 30px; }
-.products .item p { min-height: 48px; margin-bottom: 15px; }
-.products .item div { text-align: center; }
+/* Each product is a caption row and a picture row of the page grid (subgrid), so in every
+   row of products the captions share a bottom line and sit 15px above their pictures,
+   and the pictures start at the same height. The 60px between rows of products is
+   padding under each picture. */
+.products { row-gap: 0; margin-top: 30px; }
+.products .item { display: grid; grid-row: span 2; grid-template-rows: subgrid; }
+.products .item p { align-self: end; margin-bottom: 15px; }
+.products .item div { padding-bottom: 60px; text-align: center; }
 .calendly { width: 100%; height: 700px; border: 0; }
 
 /* ---------- Phones: one column, centred ---------- */
@@ -330,7 +335,7 @@ main { padding-block: 60px; }
 a.soft { color: var(--link-soft); }
 a.plain { color: inherit; text-decoration: none; }
 .vo-help .feature { margin-top: 45px; }
-.vo-help .products + .feature { margin-top: 75px; }
+.vo-help .products + .feature { margin-top: 15px; } /* plus the last picture's 60px padding */
 
 /* Image widths (relative to their column) */
 .w-36 { width: 36%; }
