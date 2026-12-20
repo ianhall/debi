@@ -70,18 +70,22 @@ p:last-child { margin-bottom: 0; }
   margin: 0;
   padding: 0;
   list-style: none;
-  background: var(--bg);
+  /* Frosted white glass: the page shows through, blurred, behind the items. */
+  background: rgba(255, 255, 255, .35);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
   box-shadow: 0 6px 10px rgba(0, 0, 0, .2);
 }
 .menu li a {
   display: block;
   padding: 8px 15px;
-  border-top: 1px solid rgba(255, 255, 255, .15);
   color: #000;
   font-weight: 700;
   text-decoration: none;
 }
-.menu li a:hover { background: rgba(255, 255, 255, .15); }
+/* A subtle line between items. */
+.menu li + li a { border-top: 1px solid rgba(0, 0, 0, .15); }
+.menu li a:hover { background: rgba(255, 255, 255, .4); }
 
 /* ---------- Header and footer ---------- */
 
