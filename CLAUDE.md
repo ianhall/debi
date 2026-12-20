@@ -21,8 +21,9 @@ and hosting. This file adds how changes are made and what to watch out for.
   (mockup screenshots help for visual choices) and recommend one.
 - **One branch and pull request per change**, branched from the latest `main`.
   Don't commit to `main` directly. Merge only when Ian says so; after merging,
-  check the live site has picked up the change. Ian deletes merged branches on
-  GitHub himself.
+  check the live site has picked up the change. GitHub deletes the branch
+  automatically when its pull request is merged (repository setting), so there
+  is no need to ask Ian to delete it.
 - **Don't change wording or content** (captions, credits, prices, dates) unless
   asked. If something looks wrong, point it out and ask.
 - **After editing `css/site.css` or anything in `js/`, run `bin/stamp-assets`** and
