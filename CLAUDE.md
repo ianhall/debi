@@ -7,7 +7,7 @@ and hosting. This file adds how changes are made and what to watch out for.
 ## The site
 
 - Debi Derryberry's website, https://debiderryberry.com. Plain static HTML, one
-  stylesheet (`css/site.css`), one script (`js/player.js`). No build step and no
+  stylesheet (`css/site.css`), two small scripts (`js/player.js`, `js/menu.js`). No build step and no
   framework; keep it that way unless asked.
 - GitHub Pages publishes the `main` branch of `ianhall/debi` to the domain
   (`CNAME`). Anything merged into `main` is live about 45 seconds later.
@@ -25,7 +25,7 @@ and hosting. This file adds how changes are made and what to watch out for.
   GitHub himself.
 - **Don't change wording or content** (captions, credits, prices, dates) unless
   asked. If something looks wrong, point it out and ask.
-- **After editing `css/site.css` or `js/player.js`, run `bin/stamp-assets`** and
+- **After editing `css/site.css` or anything in `js/`, run `bin/stamp-assets`** and
   commit the updated pages. Without it, browsers (especially Safari on iPad)
   keep showing the old stylesheet for up to 10 minutes.
 
@@ -43,6 +43,8 @@ and hosting. This file adds how changes are made and what to watch out for.
 
 ## Conventions and gotchas
 
+- **The "☰ Menu" bar is sticky** (pinned to the top while scrolling); its list
+  drops down over the page. Keep it in that strip above the header.
 - **Header, menu and footer are copied into every page** (`index.html`,
   `*/index.html`; `404.html` has no footer). Change them everywhere.
 - **Relative links only** (`../images/...` from sub-pages, `images/...` from the

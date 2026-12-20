@@ -5,7 +5,7 @@
 # e.g. css/site.css?v=3f9a1c2e, so browsers fetch the new file as soon as it
 # changes instead of using a saved copy.
 #
-# Run from the repository root after editing css/site.css or js/player.js:
+# Run from the repository root after editing css/site.css or any script in js/:
 #
 #   bin/stamp-assets
 #
@@ -13,7 +13,7 @@
 
 require "digest"
 
-ASSETS = %w[css/site.css js/player.js].freeze
+ASSETS = %w[css/site.css js/player.js js/menu.js].freeze
 
 root = File.expand_path("..", __dir__)
 Dir.chdir(root)
