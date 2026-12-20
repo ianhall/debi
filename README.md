@@ -11,6 +11,7 @@ one small JS file). No build step.
 | `404.html` | "Page not found" page. |
 | `css/site.css` | The only stylesheet. Colours and fonts are defined at the top in `:root`. |
 | `js/player.js` | The audio player on the Characters page (play/pause, progress bar). Without JavaScript the browser's own player is shown. |
+| `js/menu.js` | Closes the open "☰ Menu" when you tap elsewhere or press Esc. Loaded on every page. |
 | `images/` | All pictures. `images/icons.svg` holds the social media icons. |
 | `audio/` | The 23 character voice clips. |
 
@@ -31,7 +32,7 @@ Keep new links relative too.
 Pages link to the stylesheet and script with a version fingerprint, for example
 `css/site.css?v=f578c648`. Browsers keep saved copies of these files, so the
 fingerprint is what makes them fetch the new version straight away. After
-changing `css/site.css` or `js/player.js`, run this from the repository root:
+changing `css/site.css`, `js/player.js` or `js/menu.js`, run this from the repository root:
 
     bin/stamp-assets
 
