@@ -58,12 +58,13 @@ p:last-child { margin-bottom: 0; }
   inset: 0;
   z-index: -1;
 }
-/* The open list drops down over the page instead of pushing it down. */
+/* The open list drops down over the page instead of pushing it down. It is only as
+   wide as its longest item, hanging under the button (left on desktop, right on phones). */
 .menu ul {
   position: absolute;
   top: 100%;
   left: 0;
-  right: 0;
+  width: max-content;
   max-height: calc(100vh - 50px);
   overflow-y: auto;
   margin: 0;
@@ -74,7 +75,7 @@ p:last-child { margin-bottom: 0; }
 }
 .menu li a {
   display: block;
-  padding: 8px 10px;
+  padding: 8px 15px;
   border-top: 1px solid rgba(255, 255, 255, .15);
   color: #000;
   font-weight: 700;
@@ -313,9 +314,8 @@ main { padding-block: 60px; }
 
 @media (max-width: 767px) {
   .menu { text-align: right; }
-  /* Menu items line up under the "☰ Menu" button on the right. */
-  .menu ul { text-align: right; }
-  .menu li a { padding-right: 15px; }
+  /* On phones the list hangs from the right, with items lined up under the button. */
+  .menu ul { left: auto; right: 0; text-align: right; }
 
   .site-header .container, .site-footer .container { flex-direction: column; text-align: center; }
   .site-header .logo-link { margin-bottom: 8px; }
