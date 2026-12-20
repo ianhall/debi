@@ -2,7 +2,7 @@
 
 Guidance for Claude when working on this repository. Read `README.md` first: it
 covers the layout, fonts and heading classes, relative links, `bin/stamp-assets`
-and hosting. This file adds how changes are made and what to watch out for.
+and previewing locally. This file adds how changes are made and what to watch out for.
 
 ## The site
 
