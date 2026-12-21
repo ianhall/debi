@@ -62,7 +62,9 @@ and previewing locally. This file adds how changes are made and what to watch ou
   reuse these names for components, and check `css/site.css` before adding a
   new class name.
 - **Appearances**: one table row per event, in date order, dates written like
-  `January 8 - 10 2027` (no comma). The page has
+  `January 8 - 10 2027` (no comma), locations like `Grand Rapids, MI`. When an
+  organiser runs several events (e.g. NostalgiaCon), include the city in the
+  event name: `NostalgiaCon Grand Rapids`. The page has
   `<meta name="format-detection" content="telephone=no">` because iPhone Safari
   otherwise turns those dates into "Call?" links.
 - **Characters**: pictures are transparent PNGs in `images/characters/`, shown in
