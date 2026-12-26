@@ -71,6 +71,8 @@ and previewing locally. This file adds how changes are made and what to watch ou
   150px boxes (`object-fit: contain`); clips are in `audio/`. Each card and each
   video block is a flex column with the player or video pinned to the bottom so
   rows line up.
+- **Honey Pig** (Debi's band, on the Country / Folk Music page) is always two
+  words in text. Web addresses such as `@HoneyPigMusic` stay as they are.
 - **KIDS badge**: the Debi Derryberry KIDS YouTube channel is marked with a
   yellow "KIDS" badge (footer on every page, and the Biography page).
 - **Links**: keep Sweetwater affiliate tracking parameters as they are. Amazon
